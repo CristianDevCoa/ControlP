@@ -8,7 +8,7 @@ on:
 
 jobs:
   build-test:
-    runs-on: macos-latest-large
+    runs-on: macos-latest
 
     steps:
       - name: Descargar el código
