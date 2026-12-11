@@ -45,7 +45,7 @@ jobs:
           name: reporte-cobertura
           path: coveragereport
 
-        - name: Verificar umbral de cobertura
+      - name: Verificar umbral de cobertura
         env:
           UMBRAL: 55
 
